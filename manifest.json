@@ -1,7 +1,7 @@
 {
-  "version": "20261220",
-  "sha256": "5a71a81839dd4052c6fdb27b0416cf0d0be3e4de91ddf370ebb55e675fdde3d0",
+  "version": "20261221",
+  "sha256": "7c9663fbdbbc98b8da9d930096a51a4f5d03a077e3f7a14657a3a6072e604f0e",
   "compression": "zlib",
   "url": "https://freeeku.github.io/cybus/gtfs.sqlite.zz",
-  "size_bytes": 129236992
+  "size_bytes": 121651200
 }
